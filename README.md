@@ -62,15 +62,15 @@ The fix positions the line halfway down each marker. Check that the centers line
 | Codex | `.agents/skills/designlens-uiux-review/` |
 | Claude Code | `.claude/skills/designlens-uiux-review/` |
 
-Reopen the project and start a new session. Attach a screenshot or point the agent to a local app. Replace the example task with your own.
+Reopen the project and start a new session. Share a screenshot, recording, URL, or local project. If you have a specific audience, task, or device in mind, mention it with your request.
 
-**1. Request a review**
+**1. Review your interface**
 
-> Use designlens-uiux-review to review this rental site on desktop and mobile. A traveler needs to compare vans, select dates, and save a trip. Separate confirmed issues from suggestions and open questions. Deliver the report, annotated HTML, repair list, and a DESIGN.md for a redesign. Leave the source unchanged.
+> Use designlens-uiux-review to review this interface. Check the layout, visual hierarchy, readability, and consistency. Identify where users may struggle to complete key tasks. Separate confirmed issues from design suggestions and flag anything you cannot verify. Provide a review report, an annotated HTML page, and a prioritized list of fixes. Include DESIGN.md if a redesign is needed. Leave the source files unchanged.
 
 **2. Implement the changes you approve**
 
-> Work on a copy of the project. Read DESIGN.md, the repair list, and the cited references. Follow the skill’s repair-execution.md guide and preserve the booking rules, prices, and core actions. Repeat the original task at the same viewport sizes. Show before-and-after screenshots and list anything you could not verify.
+> Apply the approved changes to a copy of the project. Follow the skill’s repair-execution.md guide, the repair list, and any provided DESIGN.md and references. Preserve existing functionality, content, and business rules. Recheck the same tasks at the same screen sizes. Show before-and-after screenshots and list anything you could not verify.
 
 [Implementation guide](designlens-uiux-review/references/repair-execution.md) · [English source](designlens-uiux-review/SKILL.md) · [Chinese source](designlens-uiux-review-zh/SKILL.md) · [All v0.9.56 downloads](https://github.com/faywang-1031/DesignLens/releases/tag/v0.9.56)
 
