@@ -4,7 +4,7 @@
 
 DesignLens is a UI/UX review skill for Codex and Claude Code. Start with a screenshot, recording, URL, or local project. Get annotated screens, specific fixes, and criteria for checking the result.
 
-[Download v0.9.56](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-v0.9.56.zip) · [Quick start](#quick-start) · [Annotations](#visual-issue-annotations) · [Examples](#more-examples)
+[Download v0.9.56](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-v0.9.56.zip) · [Quick start](#quick-start) · [Annotations](#visual-issue-annotations)
 
 ## Before & after
 
@@ -12,7 +12,7 @@ DesignLens is a UI/UX review skill for Codex and Claude Code. Start with a scree
 
 **Driftwood · Campervan rentals** — How many people can sleep in a van? What does a night cost? The redesign answers both questions above the photo and puts the fleet comparison one click away.
 
-DesignLens v0.9.56 produced the reviews and repair plans. A coding agent applied the approved changes to separate copies of the demo projects.
+DesignLens v0.9.56 produced the review and repair plan. A coding agent applied the approved changes to a copy of the demo project. The campervan image is AI-generated concept artwork.
 
 ## What DesignLens does
 
@@ -36,37 +36,6 @@ On Driftwood, the dashed line ran **21.5 px below the centers** of the three ste
 ![The original connector grazes the bottom of the circles. The corrected connector runs through their centers. The evidence panel specifies a tolerance of one pixel.](assets/showcase/annotation-detail.png)
 
 The fix positions the line halfway down each marker. Check that the centers line up within **1 px** on desktop and that the line disappears when the steps stack on mobile.
-
-## More examples
-
-### Bike fleet dashboard
-
-QingRide gives the district map more space and moves the selected district’s figures beside it. The operator can inspect a district without covering its neighbors.
-
-![QingRide before and after. A dark fleet dashboard with a floating map panel becomes a light workspace with a larger map and a separate district summary.](assets/showcase/dashboard-comparison.png)
-
-### Staff scheduling
-
-Shiftplan brings the staffing gap into the schedule header. The manager can see which day and shift need coverage without opening the reminder.
-
-![Shiftplan before and after. The redesigned weekly schedule puts an open Saturday shift above the team grid and shows shift times as bars.](assets/showcase/saas-comparison.png)
-
-### Coffee subscriptions
-
-Shanye Coffee replaces the mountain illustration with a close view of the bag and tasting card. The opening copy now includes the bag size and grind options.
-
-![Shanye Coffee before and after. The original landscape gives way to a bag of coffee, a tasting card and subscription details.](assets/showcase/ecommerce-comparison.png)
-
-<details>
-<summary><strong>See Driftwood on mobile at 390 px</strong></summary>
-
-The form trades a compact row of date fields for full-width controls. The new layout takes more scrolling, but each date now has more room.
-
-![Driftwood at 390 pixels before and after. The redesigned mobile screen shows pricing, a campervan photo and stacked booking fields.](assets/showcase/mobile-comparison.png)
-
-</details>
-
-*Screenshots come from demo projects. The dashboard, scheduling, and coffee examples were translated into English for display. The campervan image is AI-generated concept artwork.*
 
 ## How it works
 
