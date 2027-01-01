@@ -1,0 +1,2479 @@
+{
+  "snapshot_date": "2026-12-04",
+  "supplement_date": "2026-12-17",
+  "purpose": "Original confirmed resource records; historical workflow-status notes do not override current repair instructions.",
+  "source_notes_language": "zh",
+  "items": [
+    {
+      "name": "Adobe Color",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Adobe Color",
+        "url": "https://color.adobe.com/",
+        "category": "配色",
+        "role": "配色探索、图像提色与方案比较",
+        "boundary": "色板不直接等于完整UI状态色系",
+        "reading_scope": "当前官方入口及功能说明",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Adobe Color",
+          "url": "https://color.adobe.com/",
+          "role": "配色探索、图像提色与方案比较",
+          "checked": "当前官方入口及功能说明",
+          "limit": "色板不直接等于完整UI状态色系",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "色彩关系与实施"
+    },
+    {
+      "name": "Typewolf",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Typewolf",
+        "url": "https://www.typewolf.com/",
+        "category": "字体",
+        "role": "真实网页中的字体识别与搭配",
+        "boundary": "案例字体需另核许可、字形覆盖及中文适配，不当作已取得字体文件",
+        "reading_scope": "官方首页与Daylight案例字体信息",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Typewolf",
+          "url": "https://www.typewolf.com/",
+          "role": "真实网页中的字体识别与搭配",
+          "checked": "官方首页与Daylight案例字体信息",
+          "limit": "案例字体需另核许可、字形覆盖及中文适配，不当作已取得字体文件",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "字体与排版"
+    },
+    {
+      "name": "Fonts In Use",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Fonts In Use",
+        "url": "https://fontsinuse.com/in/2/formats/3/web",
+        "category": "字体",
+        "role": "按行业与媒介检索字体性格和排版表达",
+        "boundary": "平面与品牌案例需按屏幕阅读条件再评估",
+        "reading_scope": "官方About及Web分类",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Fonts In Use",
+          "url": "https://fontsinuse.com/in/2/formats/3/web",
+          "role": "按行业与媒介检索字体性格和排版表达",
+          "checked": "官方About及Web分类",
+          "limit": "平面与品牌案例需按屏幕阅读条件再评估",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "字体与排版"
+    },
+    {
+      "name": "Landbook",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Landbook",
+        "url": "https://land-book.com/design/website/design",
+        "category": "页面与UX案例",
+        "role": "官网、落地页的整页构图与区块节奏",
+        "boundary": "未逐站检验交互与响应式；部分高级功能受访问权限限制",
+        "reading_scope": "官方搜索索引中的分类、样例、筛选说明；首页直接打开失败",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Landbook",
+          "url": "https://land-book.com/design/website/design",
+          "role": "官网、落地页的整页构图与区块节奏",
+          "checked": "官方搜索索引中的分类、样例、筛选说明；首页直接打开失败",
+          "limit": "未逐站检验交互与响应式；部分高级功能受访问权限限制",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Mobbin",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Mobbin",
+        "url": "https://mobbin.com/",
+        "category": "页面与UX案例",
+        "role": "真实应用的页面密度、内容组织及视觉连续性",
+        "boundary": "应用案例须按当前账户可访问内容核对，不声称已读取完整付费流程",
+        "reading_scope": "公开首页及产品说明，未进入登录后完整案例",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Mobbin",
+          "url": "https://mobbin.com/",
+          "role": "真实应用的页面密度、内容组织及视觉连续性",
+          "checked": "公开首页及产品说明，未进入登录后完整案例",
+          "limit": "应用案例须按当前账户可访问内容核对，不声称已读取完整付费流程",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "Pentagram",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Pentagram",
+        "url": "https://www.pentagram.com/digital-experiences",
+        "category": "整体风格与品牌叙事",
+        "role": "优先数字体验类目，仅用于创意和品牌叙事借鉴，尤其落地页；不泛化为常规后台组件规范",
+        "boundary": "包含品牌/平面项目，需筛选数字界面适用部分；不照搬标志或定制字体",
+        "reading_scope": "本轮已读取官方专门分类入口",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Pentagram",
+          "url": "https://www.pentagram.com/digital-experiences",
+          "role": "优先数字体验类目，仅用于创意和品牌叙事借鉴，尤其落地页；不泛化为常规后台组件规范",
+          "checked": "本轮已读取官方专门分类入口",
+          "limit": "包含品牌/平面项目，需筛选数字界面适用部分；不照搬标志或定制字体",
+          "status": "用户已确认采用"
+        }
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Wada Sanzō / A Dictionary of Color Combinations",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Wada Sanzō / A Dictionary of Color Combinations",
+        "url": "https://sanzo-wada.dmbk.io/",
+        "category": "配色",
+        "role": "研究不同色相、明暗和强弱色之间的配合；包含深蓝、棕、橄榄、鲜艳和柔和色域",
+        "boundary": "数字色值为屏幕参考，不证明与纸本原色完全一致；非完整UI语义色系",
+        "reading_scope": "首页色样、About与数据入口；未逐组合视觉核对",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Wada Sanzō / A Dictionary of Color Combinations",
+          "url": "https://sanzo-wada.dmbk.io/",
+          "source": "https://sanzo-wada.dmbk.io/about",
+          "type": "基于书籍的第三方数字整理",
+          "role": "研究不同色相、明暗和强弱色之间的配合；包含深蓝、棕、橄榄、鲜艳和柔和色域",
+          "checked": "首页色样、About与数据入口；未逐组合视觉核对",
+          "limit": "数字色值为屏幕参考，不证明与纸本原色完全一致；非完整UI语义色系",
+          "status": "用户本轮确认采用",
+          "position": "主要配色参考"
+        }
+      },
+      "purpose_group": "色彩关系与实施"
+    },
+    {
+      "name": "Color Lisa",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Color Lisa",
+        "url": "https://colorlisa.com/",
+        "category": "配色",
+        "role": "从具名作品寻找浓郁、克制、自然或鲜明的色彩关系，拓宽模板之外的选择",
+        "boundary": "艺术配色不直接等于可读性合格的UI配色；色值归属网站整理",
+        "reading_scope": "页面及Rothko、Hopper等具名色板；原画颜色未独立重新测量",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Color Lisa",
+          "url": "https://colorlisa.com/",
+          "type": "艺术作品配色整理",
+          "role": "从具名作品寻找浓郁、克制、自然或鲜明的色彩关系，拓宽模板之外的选择",
+          "checked": "页面及Rothko、Hopper等具名色板；原画颜色未独立重新测量",
+          "limit": "艺术配色不直接等于可读性合格的UI配色；色值归属网站整理",
+          "status": "用户本轮确认采用",
+          "position": "主要配色参考"
+        }
+      },
+      "purpose_group": "色彩关系与实施"
+    },
+    {
+      "name": "Pigment by ShapeFactory",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Pigment by ShapeFactory",
+        "url": "https://pigment.shapefactory.co/",
+        "category": "配色",
+        "role": "探索底色/强调色关系及明暗变化，含深色、大地色和强对比组合",
+        "boundary": "生成或选出的双色只是起点，不能替代全站状态和数据配色",
+        "reading_scope": "官方页面色值及Pigment/Lighting控件，未执行交互或导出",
+        "status": "正式收录：此前已确认",
+        "source_record": "analysis\\2026-12-04-aesthetic-reference-proposal\\accepted-resources.json",
+        "source_details": {
+          "name": "Pigment by ShapeFactory",
+          "url": "https://pigment.shapefactory.co/",
+          "type": "双色配色探索工具",
+          "role": "探索底色/强调色关系及明暗变化，含深色、大地色和强对比组合",
+          "checked": "官方页面色值及Pigment/Lighting控件，未执行交互或导出",
+          "limit": "生成或选出的双色只是起点，不能替代全站状态和数据配色",
+          "status": "用户本轮确认采用",
+          "position": "补充探索工具"
+        }
+      },
+      "purpose_group": "色彩关系与实施"
+    },
+    {
+      "name": "Refero Styles",
+      "tier": "正式参考",
+      "source_record": "https://styles.refero.design/",
+      "resource": {
+        "name": "Refero Styles",
+        "url": "https://styles.refero.design/",
+        "category": "整体风格与设计解析",
+        "role": "提取视觉语言、构图、素材和组件关系，适配为项目设计说明。",
+        "boundary": "第三方设计参考。核对实际访问范围与项目要求。",
+        "reading_scope": "沿用 2026-12-17 已查阅的首页与 Dimension 风格示例。其他案例需按实际可见内容核对。",
+        "status": "v0.9.53 增补",
+        "source_record": "https://styles.refero.design/",
+        "supplemental_sources": [
+          "https://styles.refero.design/style/fbcf9cbb-7c6b-449d-862a-bce521a8ab1d"
+        ]
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "getdesign.md",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "getdesign.md",
+        "url": "https://getdesign.md/",
+        "category": "整体风格与设计解析",
+        "role": "参考如何把色彩、字体、间距与组件关系组织成可交接的设计说明，减少局部修法各自为政。",
+        "boundary": "第三方分析，不是Apple等品牌的官方规范；挑选适合产品的设计关系，不整份套用色值、字体或固定尺寸。统一交接写法仍延期。",
+        "reading_scope": "已读首页及Apple DESIGN.md公开说明、部分预览；未安装MCP或执行页面命令。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          1
+        ],
+        "supplemental_sources": [
+          "https://getdesign.md/apple/design-md"
+        ]
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "The Component Gallery",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "The Component Gallery",
+        "url": "https://component.gallery/?ref=ux-news.com",
+        "category": "组件与代码参考",
+        "role": "按组件名称和同义词查找跨设计系统的对照示例，补充现有三套组件库的检索范围。",
+        "boundary": "作为组件索引和比较入口；具体实现回到原设计系统最新文档，不把聚合文章作为唯一技术依据。",
+        "reading_scope": "已读首页及Popover页面的目录、案例来源和部分正文；发现打开态aria-expanded表述疑似笔误，不采纳该代码说明。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          8
+        ],
+        "supplemental_sources": [
+          "https://component.gallery/components/popover/"
+        ]
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Refero",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Refero",
+        "url": "https://refero.design/?ref=producthunt",
+        "category": "页面与UX案例",
+        "role": "补充按页面类型、UI元素和流程查找真实产品案例，适合表格、设置、空状态等修法。",
+        "boundary": "与Mobbin按具体案例互补，不重复存同一页面；使用时核实访问权限、上下文及目标状态。",
+        "reading_scope": "首页直读无正文；依据官方域名搜索索引核对分类和定位，未进入完整案例。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          10
+        ],
+        "supplemental_sources": [
+          "https://refero.design/?ref_type=adv",
+          "https://refero.design/?via=buildinpublic"
+        ]
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "Growth.Design",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Growth.Design",
+        "url": "https://growth.design/",
+        "category": "页面与UX案例",
+        "role": "为引导、价值解释、选择负担、退出和订阅流程提供带原因的案例拆解。",
+        "boundary": "案例推论不能当普适规律或效果保证；保留自主选择与透明度，不把转化率作为唯一目标。",
+        "reading_scope": "已读官方案例目录与Blinkist、Headspace、Temu等索引节选；未完整观看每篇漫画或视频。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          11
+        ],
+        "supplemental_sources": [
+          "https://growth.design/case-studies",
+          "https://growth.design/case-studies/blinkist-user-onboarding"
+        ]
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "Awesome Marketing Websites",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Awesome Marketing Websites",
+        "url": "https://awesomemarketingwebsites.com/",
+        "category": "页面与UX案例",
+        "role": "按整站、页面和区块查首屏、功能说明、CTA、价格和案例叙事。",
+        "boundary": "针对落地页和营销内容；区块应服务具体信息，不拼成重复Bento模板，也不直接套到后台。",
+        "reading_scope": "已读官网区块与页面目录；未逐个打开原站验证。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          18
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Iconoir",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Iconoir",
+        "url": "https://iconoir.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "为界面提供统一的线性图标与可调线重方案，减少同页混用图标。",
+        "boundary": "与Heroicons择适合的一族；按实际显示尺寸核对光学大小和辨识度。",
+        "reading_scope": "已读官方首页、格式、线重与文档入口；未逐图审计。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          22
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Streamline",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Streamline",
+        "url": "https://home.streamlinehq.com/",
+        "category": "图标与视觉素材",
+        "role": "从成套图标与插画系列中选择统一的形状、线重和细节语言，改善资产品质。",
+        "boundary": "选择具体系列后核对授权与可用资产；同一页面不拼接多个不相容系列。",
+        "reading_scope": "已读官方产品分类和免费/Pro入口；未下载付费素材。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          26
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Heroicons",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Heroicons",
+        "url": "https://heroicons.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "为通用Web界面提供同族SVG图标，修复图标混杂、线重和形状不一致。",
+        "boundary": "优先沿用合理的既有图标系统；不是每个项目都必须更换成Heroicons。",
+        "reading_scope": "已读官方首页、格式及React/Vue入口。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          34
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Google Fonts",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Google Fonts",
+        "url": "https://fonts.google.com/?ref=producthunt",
+        "category": "字体",
+        "role": "把字体气质参考落实到可取得的字体文件、语言覆盖和字重选择。",
+        "boundary": "与Typewolf、Fonts In Use分工；逐字体核对中文覆盖、许可、回退字体和实际阅读效果。",
+        "reading_scope": "主站/FAQ无可读正文；已核对官方google/fonts仓库的文件、元数据、语言和许可说明。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          35
+        ],
+        "supplemental_sources": [
+          "https://github.com/google/fonts"
+        ]
+      },
+      "purpose_group": "字体与排版"
+    },
+    {
+      "name": "Tailwind Plus",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Tailwind Plus",
+        "url": "https://tailwindcss.com/plus",
+        "category": "组件与代码参考",
+        "role": "补充页面级表单、表格、弹窗、导航和应用布局的组合参考，连接现有基础组件与整页修法。",
+        "boundary": "属于条件参照，不要求更换框架；付费代码须有实际访问权限，默认外观不等于产品最佳风格。",
+        "reading_scope": "直接访问首页和Application UI页均转登录；官方搜索索引可见类别，未读付费代码或运行组件。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          37
+        ],
+        "supplemental_sources": [
+          "https://tailwindcss.com/plus/ui-blocks/application-ui"
+        ]
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Unsplash",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Unsplash",
+        "url": "https://unsplash.com/",
+        "category": "图标与视觉素材",
+        "role": "为需要真实摄影质感的界面查找图片和构图方向，补足现有配色/字体资源。",
+        "boundary": "不替换真实商品、客户案例或业务证据；素材适配、裁切与使用条件逐项核对。",
+        "reading_scope": "已读官方照片分类和素材入口；未选取或下载具体图片。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          38
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "摄影与人物素材"
+    },
+    {
+      "name": "Tremor",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Tremor",
+        "url": "https://www.tremor.so/",
+        "category": "UI／数据可视化",
+        "role": "补充仪表盘、图表、指标和筛选组件之间的组织关系，重点解决数据区层级、图例、数值格式和比较效率。",
+        "boundary": "优先借鉴可查看的开源组件；付费 Blocks 单独核许可。示例数据与默认色板不直接照搬。",
+        "reading_scope": "已读官网与 Area Chart 文档；未遍历全部组件或测试交互。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1180",
+        "source_url": "https://www.tremor.so/",
+        "source_occurrences": [
+          {
+            "page": "Product Research and Development 产品研发",
+            "section": "Data Analysis 数据分析",
+            "title": "tremorlabsTremor – Copy-and-Paste Tailwind CSS UI Components for Chart…",
+            "url": "https://www.tremor.so/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.tremor.so/",
+          "https://www.tremor.so/docs/visualizations/area-chart"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Nuxt UI",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Nuxt UI",
+        "url": "https://ui.nuxt.com/",
+        "category": "UI／Vue组件",
+        "role": "补齐现有参考库偏 React 的缺口，给 Vue/Nuxt 表单、数据表、弹层和页面布局提供同技术体系的参照。",
+        "boundary": "按当前项目栈选用；不为引用示例要求项目迁移框架，也不把默认主题当品牌方案。",
+        "reading_scope": "已读官方首页组件范围和适用说明；具体变体待使用时核查。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1290",
+        "source_url": "https://ui.nuxt.com/",
+        "source_occurrences": [
+          {
+            "page": "Productivity 生产力",
+            "section": "Content Management Systems 内容管理系统",
+            "title": "Nuxt UIThe Intuitive Vue UI Library - Nuxt UI",
+            "url": "https://ui.nuxt.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://ui.nuxt.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "assistant-ui",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "assistant-ui",
+        "url": "https://www.assistant-ui.com/",
+        "category": "UI＋UX／AI对话界面",
+        "role": "补充消息、输入区、附件、生成过程、工具调用和确认等对话界面组织参考。",
+        "boundary": "仅在 AI 对话或代理产品中调用；页面示例不证明后端能力已经实现。",
+        "reading_scope": "已读官方公开组件与运行时功能说明；未接入后端或测试流程。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1161",
+        "source_url": "https://assistant-ui.com/",
+        "source_occurrences": [
+          {
+            "page": "Product Research and Development 产品研发",
+            "section": "Product Infrastructure Services 产品基础服务",
+            "title": "assistant-uiassistant-ui",
+            "url": "https://assistant-ui.com/?utm_source=chatgpt.com",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.assistant-ui.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Relume",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Relume",
+        "url": "https://www.relume.ai/",
+        "category": "UI＋审美／落地页结构",
+        "role": "为首屏、价值说明、案例、价格与行动入口等内容区提供可组合的结构参照，减少只有抽象审美方向、没有布局动作的问题。",
+        "boundary": "限定组件与版式资源；避免整页套用同一模板。官网已从 .io 跳转 .ai，生成服务不自动接入。",
+        "reading_scope": "已读当前官方首页和组件系统范围；未读取付费库全部内容。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0059",
+        "source_url": "https://www.relume.io/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "AI",
+            "title": "Relume — Websites designed & built faster with AI | AI websi…",
+            "url": "https://www.relume.io/",
+            "count": 1
+          },
+          {
+            "page": "Mobbin App&Web",
+            "section": "Graphics & Design 平面与设计",
+            "title": "Relume — Websites designed & built faster with AI | AI websi…",
+            "url": "https://www.relume.io/",
+            "count": 1
+          },
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Wireframing 线框设计",
+            "title": "Relume — Websites designed & built faster with AI | AI websi…",
+            "url": "https://www.relume.io/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Website builders 网站构建器",
+            "title": "Relume — Websites designed & built faster with AI | AI websi…",
+            "url": "https://www.relume.io/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.relume.ai/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "布局、层级与实现方法"
+    },
+    {
+      "name": "OKLCH Color Picker",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "OKLCH Color Picker",
+        "url": "https://oklch.com/",
+        "category": "审美／色彩实施辅助",
+        "role": "在既定品牌色基础上比较明度、彩度和色相，帮助把配色方向落实成层次更稳定的色阶。",
+        "boundary": "这是色彩调整工具，不是风格案例库；不能以 OKLCH 数值替代页面对比度与真实状态复核。",
+        "reading_scope": "已读官方工具界面、色域和回退说明；未生成项目色板。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0808",
+        "source_url": "https://oklch.com/#0.7,0.1,129,100",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Graphic design tools 平面设计工具",
+            "title": "OKLCH Color Picker & Converter",
+            "url": "https://oklch.com/?ref=producthunt#0.7,0.1,129,100",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://oklch.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "色彩关系与实施"
+    },
+    {
+      "name": "Practical UI",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Practical UI",
+        "url": "https://www.practical-ui.com/",
+        "category": "UI／设计决策知识",
+        "role": "作为解释层级、布局、间距、文字、表单和按钮修法的知识来源，帮助写清为什么这样改。",
+        "boundary": "只引用已取得的公开内容；付费全书未读。示例行长、字号和间距不转成通用硬标准。",
+        "reading_scope": "已读官网章节和公开示例；免费预览入口未返回独立完整预览文档。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1922",
+        "source_url": "https://www.practical-ui.com/",
+        "source_occurrences": [
+          {
+            "page": "Physical Products 实体产品",
+            "section": "Books 书籍",
+            "title": "adhamdannawayUI design book - Practical UI",
+            "url": "https://www.practical-ui.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.practical-ui.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "布局、层级与实现方法"
+    },
+    {
+      "name": "Pexels",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Pexels",
+        "url": "https://www.pexels.com/",
+        "category": "审美／摄影与视频资产",
+        "role": "在现有 Unsplash 之外补充真实摄影与视频选材，服务首屏叙事、产品情境和资产替换。",
+        "boundary": "与 Unsplash 二选一检索即可；具体资产再核许可、裁切与产品真实性，不把图库照片假称真实产品或客户。",
+        "reading_scope": "已读官方首页素材分类；未逐资产审美或授权核验。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0844",
+        "source_url": "https://www.pexels.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Stock photo sites 素材图片网站",
+            "title": "PexelsFree Stock Photos, Royalty Free Stock Images & Copyright Fre…",
+            "url": "https://www.pexels.com/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Video hosting platforms 视频平台",
+            "title": "PexelsFree Stock Photos, Royalty Free Stock Images & Copyright Fre…",
+            "url": "https://www.pexels.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.pexels.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "摄影与人物素材"
+    },
+    {
+      "name": "Framer Marketplace",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Framer Marketplace",
+        "url": "https://www.framer.com/marketplace/templates/",
+        "category": "审美／行业版式与模板",
+        "role": "按行业比较字体、图文比例、页面节奏与整体风格，筛出与产品气质相符的视觉方向。",
+        "boundary": "本次从 Notion 的 Framer 官网进一步定位官方模板目录；与 Landbook 互补，具体模板仍需检查响应式、内容适配和许可。",
+        "reading_scope": "已读官方模板目录及行业分类，未逐模板审计。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0061",
+        "source_url": "https://www.framer.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "AI",
+            "title": "Framer: Create a professional website, free. No code website…",
+            "url": "https://www.framer.com/",
+            "count": 1
+          },
+          {
+            "page": "Mobbin App&Web",
+            "section": "Graphics & Design 平面与设计",
+            "title": "Framer: Create a professional website, free. No code website…",
+            "url": "https://www.framer.com/",
+            "count": 1
+          },
+          {
+            "page": "Product Research and Development 产品研发",
+            "section": "No-Code Website Builder 无代码网站构建器",
+            "title": "Framer: Create a professional website, free. No code website…",
+            "url": "https://www.framer.com/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "Content Management Systems 内容管理系统",
+            "title": "Framer: Create a professional website, free. No code website…",
+            "url": "https://www.framer.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.framer.com/marketplace/templates/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Made in Webflow",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Made in Webflow",
+        "url": "https://webflow.com/made-in-webflow",
+        "category": "审美／可运行网页案例",
+        "role": "补充可打开的网页与交互案例，用于核对真实滚动、内容展开和版式变化，而不只看静态缩略图。",
+        "boundary": "本次从 Notion 的 Webflow 官网进一步定位官方案例目录；克隆资格与素材许可分开核查，不默认复制整站或重动效。",
+        "reading_scope": "已读官方分类、案例和可克隆筛选入口；未逐网站验证。",
+        "status": "正式收录：本轮用户确认",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0320",
+        "source_url": "https://www.webflow.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Graphics & Design 平面与设计",
+            "title": "Webflow: Create a custom website | Visual website builder",
+            "url": "https://www.webflow.com/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://webflow.com/made-in-webflow"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Octopus.do",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Octopus.do",
+        "url": "https://octopus.do/sitemap/method",
+        "category": "信息架构与内容块方法",
+        "role": "Content Brick将页面关系与页内内容块一起表达；适合把泛泛的布局建议落实到具体内容组织。",
+        "boundary": "用于表达页面关系与内容块；不默认新增页面、重排核心业务流程或把方法当硬规范。",
+        "reading_scope": "已读官方Content Brick方法正文；未操作编辑器。方法是组织内容的参考，不是必须新增页面的规范。",
+        "status": "正式收录：用户确认",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0727",
+        "source_url": "https://octopus.do/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Wireframing 线框设计",
+            "title": "AI Visual Sitemap Builder Tool, Website Planner, Architectur…",
+            "url": "https://octopus.do/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://octopus.do/sitemap/method"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "布局、层级与实现方法"
+    },
+    {
+      "name": "Flowmapp",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Flowmapp",
+        "url": "https://www.flowmapp.com/features/user-flow-diagram-examples",
+        "category": "UX路径与流程示例",
+        "role": "注册、下单、头像修改和搜索等流程可作路径对照；用于明确入口、步骤与结果，保留现有业务约束。",
+        "boundary": "按当前任务对照入口、步骤与结果；保留业务约束，示例不能证明异常分支完整。",
+        "reading_scope": "已读官方流程示例正文及站点结构目录；未逐个运行嵌入项目，不能据此认定异常分支完整。",
+        "status": "正式收录：用户确认",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0728",
+        "source_url": "https://www.flowmapp.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Wireframing 线框设计",
+            "title": "Flowmapp website planning tool: Sitemaps, User Flows, Wirefr…",
+            "url": "https://www.flowmapp.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.flowmapp.com/features/user-flow-diagram-examples",
+          "https://www.flowmapp.com/features/sitemap"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "Tailwind CSS",
+      "tier": "正式参考",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/accepted-resources.json",
+      "resource": {
+        "name": "Tailwind CSS",
+        "url": "https://tailwindcss.com/docs/theme",
+        "category": "主题变量与响应式实现",
+        "role": "借用主题变量、容器查询和布局实现方法，将已有设计决策稳定落地；不套默认配色、尺寸或断点。",
+        "boundary": "匹配项目实际版本与技术栈；主题变量和响应式用来实现已确定的设计，不套默认数值或要求迁移技术栈。",
+        "reading_scope": "已读官方主题变量、响应式及容器查询说明；实施前须匹配项目版本，示例值非硬标准。",
+        "status": "正式收录：用户确认",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0750",
+        "source_url": "https://tailwindcss.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "UI frameworks UI 框架",
+            "title": "Tailwind CSSTailwind CSS - Rapidly build modern websites without ever le…",
+            "url": "https://tailwindcss.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://tailwindcss.com/docs/theme",
+          "https://tailwindcss.com/docs/responsive-design"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "布局、层级与实现方法"
+    },
+    {
+      "name": "Griddy Icons",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Griddy Icons",
+        "url": "https://griddyicons.com/",
+        "category": "图标与视觉素材",
+        "role": "用于需要鲜明实用气质的同族图标替换。",
+        "boundary": "先与产品调性及现有线重比较；整族使用，不和其他库随意混搭。",
+        "reading_scope": "已读官方定位、规格与资源说明；未逐图视觉审计。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          2
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "MotionSites",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "MotionSites",
+        "url": "https://motionsites.ai/",
+        "category": "整体风格与设计解析",
+        "role": "按行业寻找首屏、动效与布局方向。",
+        "boundary": "现成提示词不作修复标准；可能放大模板化与无关动效。先选具体案例，再决定是否引用。",
+        "reading_scope": "已读官方首页及分类；未读取付费提示词或逐案例评审。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          3
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "UI Faces",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "UI Faces",
+        "url": "https://uifaces.co/",
+        "category": "图标与视觉素材",
+        "role": "在原型与测试数据中补充风格一致的头像。",
+        "boundary": "仅用于明确的模拟用户；不可替换真实用户、员工或客户评价头像。",
+        "reading_scope": "已读官方AI头像定位和分类；未下载。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          5
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "摄影与人物素材"
+    },
+    {
+      "name": "Duolingo Design",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Duolingo Design",
+        "url": "https://design.duolingo.com/resources#emoji",
+        "category": "整体风格与设计解析",
+        "role": "借鉴跨页面统一层级、间距、品牌表达与组件细节的方法。",
+        "boundary": "只提炼方法，不默认采用卡通形象或Duolingo配色；旧书签不能继续声称是已读取的完整品牌手册。",
+        "reading_scope": "原resources#emoji链接跳转到设计博客；另读core-tabs-redesign官方案例正文，未播放动图。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          6
+        ],
+        "supplemental_sources": [
+          "https://blog.duolingo.com/hub/design/",
+          "https://blog.duolingo.com/core-tabs-redesign/"
+        ]
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "21st.dev",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "21st.dev",
+        "url": "https://21st.dev/",
+        "category": "组件与代码参考",
+        "role": "为首屏、导航、卡片和局部交互寻找有特色的组件方案。",
+        "boundary": "社区案例逐个检查状态、响应式、代码依赖及产品适配；不默认引入光效、渐变或3D。",
+        "reading_scope": "已读首页组件分类和产品说明；未逐一运行或审查组件源码。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          7
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Dribbble",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Dribbble",
+        "url": "https://dribbble.com/?ref=producthunt",
+        "category": "页面与UX案例",
+        "role": "用于构图、字体、插画和局部视觉创意探索。",
+        "boundary": "概念展示与真实上线产品分开；不能从单张展示稿推导完整UX或状态规范。",
+        "reading_scope": "已读公开首页及分类，未逐作品视觉审查。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          13
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Layers",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Layers",
+        "url": "https://layers.to/explore",
+        "category": "页面与UX案例",
+        "role": "补充设计师作品、视觉表达及不同创意方向。",
+        "boundary": "社区作品需筛选具体案例，不按流行度或网站名保证质量。",
+        "reading_scope": "已读Explore中的作品和社区入口；未遍历作品。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          14
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "CodePen",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "CodePen",
+        "url": "https://codepen.io/?ref=producthunt",
+        "category": "组件与代码参考",
+        "role": "查看可运行的CSS布局、局部交互及动效实现思路。",
+        "boundary": "单个实验不等于完整生产组件；逐例检查状态、性能、输入方式及许可。",
+        "reading_scope": "已读官方平台介绍；未运行社区代码。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          16
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "a-fresh",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "a-fresh",
+        "url": "https://a-fresh.website/?ref=producthunt",
+        "category": "页面与UX案例",
+        "role": "查找整站、区块、页面、弹窗与元素的视觉案例。",
+        "boundary": "与Landbook和Awesome Marketing Websites重叠，作为找不到合适案例时的补充入口。",
+        "reading_scope": "已读官方分类和案例目录；未逐站检查。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          17
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Wall of Portfolios",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Wall of Portfolios",
+        "url": "https://www.wallofportfolios.in/?company=All",
+        "category": "页面与UX案例",
+        "role": "个人网站、工作室站点和案例叙事的专项参考。",
+        "boundary": "不作为通用后台、表单或交易流程的默认来源。",
+        "reading_scope": "已读官网作品集、案例及分类入口。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          19
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Health Icons",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Health Icons",
+        "url": "https://healthicons.org/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "健康相关界面缺少准确图标时，查找行业图形和成对线性/填充表达。",
+        "boundary": "按行业启用；图标语义需结合实际服务，不能用它替代专业内容核实。",
+        "reading_scope": "已读官方分类、样式和使用介绍；未逐图检查。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          20
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Iconhub",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Iconhub",
+        "url": "https://iconhub.io/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "在主图标库缺少合适图形时补充备选。",
+        "boundary": "与现有图标候选重叠；先确定整族样式再取用。",
+        "reading_scope": "已读样式、尺寸、线重及登录下载说明；未下载。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          21
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Thiings",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Thiings",
+        "url": "https://www.thiings.co/things",
+        "category": "图标与视觉素材",
+        "role": "需要物件型3D资产时作为专项备选。",
+        "boundary": "不作默认装饰；与产品调性吻合才启用，并逐项检查生成细节、透明边缘及统一性。",
+        "reading_scope": "官网只读到AI生成3D图标集合标题；视觉品质及具体授权待选项后核实。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          23
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Feather",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Feather",
+        "url": "https://feathericons.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "适合已使用该图标族的项目保持连续性。",
+        "boundary": "功能与Heroicons、Iconoir重叠，不为收录更多库而更换整站图标。",
+        "reading_scope": "已读官网规格和定制入口，未逐图检查。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          24
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Blendicons",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Blendicons",
+        "url": "https://blendicons.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "补充主库没有覆盖的图形与特定样式。",
+        "boundary": "大集合不等于全局一致；固定同一系列并核对单项来源。",
+        "reading_scope": "已读官方多样式目录及SVG/PNG说明。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          25
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Icons8",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Icons8",
+        "url": "https://icons8.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "需要更广泛图标、插画或图片风格时的备选来源。",
+        "boundary": "与Streamline、专门图标库重叠；按系列筛选，不以素材数量决定质量。",
+        "reading_scope": "已读官网图标/插画分类和风格目录入口。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          27
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Designment",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Designment",
+        "url": "https://www.designment.co/?ref=producthunt",
+        "category": "整体风格与设计解析",
+        "role": "从具体工作室项目借鉴产品气质如何落实到品牌和页面。",
+        "boundary": "工作室作品集不是通用设计标准；按相关行业和项目选例，避免复制品牌标识。",
+        "reading_scope": "已读官方工作室介绍、作品分类及项目标题，未逐项目复核。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          29
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Font Awesome",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Font Awesome",
+        "url": "https://fontawesome.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "现有项目已用该体系或需要广泛功能图标时沿用。",
+        "boundary": "与其他图标库同角色重叠；按已有风格与工程条件选择。",
+        "reading_scope": "已读官方图标族及工具介绍；未核查所有样式授权。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          30
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Craftwork",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Craftwork",
+        "url": "https://craftwork.design/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "在具体产品风格下寻找成套插画、字体、UI套件或模板资产。",
+        "boundary": "先筛选风格和系列；不用默认模板整体替换产品，不把付费包视为已取得。",
+        "reading_scope": "已读官方资产、模板与案例目录；Notion中出现两次，合并记录。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          32,
+          43
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "Get Illustrations",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Get Illustrations",
+        "url": "https://getillustrations.com/?ref=producthunt",
+        "category": "图标与视觉素材",
+        "role": "为空状态、引导或功能解释寻找成套可编辑插画。",
+        "boundary": "插画必须表达实际内容；筛除无关装饰与不适合产品的卡通风格，按具体包核对许可。",
+        "reading_scope": "已读官方风格、行业、素材包和编辑工具目录。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          33
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "图标与插画"
+    },
+    {
+      "name": "daisyUI",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "daisyUI",
+        "url": "https://daisyui.com/?ref=producthunt",
+        "category": "组件与代码参考",
+        "role": "已有Tailwind/daisyUI项目可参考组件结构及主题配置。",
+        "boundary": "不把现成主题当高审美保证，也不为修问题强制换库；与三套既有库按项目取舍。",
+        "reading_scope": "已读官方组件/主题入口与说明，未实测组件。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          39
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "ProtoPie",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "ProtoPie",
+        "url": "https://www.protopie.io/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "只取ProtoPie Gallery中相关交互原型作为连续状态和动效沟通参考。",
+        "boundary": "社区原型不等于经过用户验证的最佳实践；不新增使用ProtoPie的强制流程。",
+        "reading_scope": "已读官方工具说明与Gallery分类、原型标题；未运行每个原型。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          45
+        ],
+        "supplemental_sources": [
+          "https://www.protopie.io/prototype-gallery"
+        ]
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "HeroUI",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "HeroUI",
+        "url": "https://heroui.com/",
+        "category": "UI／补充组件",
+        "role": "需要另一套组件主题或移动端组件参照时使用。",
+        "boundary": "现有 shadcn/Chakra/Radix 已覆盖不少基础组件，按项目需要选择，避免混搭。",
+        "reading_scope": "已读官方开源组件与 Pro 主题说明。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0736",
+        "source_url": "https://heroui.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Interface design tools 界面设计工具",
+            "title": "hero_uiHeroUI (Previously NextUI) - Beautiful, fast and modern Reac…",
+            "url": "https://heroui.com/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://heroui.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Flowbite",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Flowbite",
+        "url": "https://flowbite.com/figma/",
+        "category": "UI／Figma与Tailwind对应",
+        "role": "需要设计稿与 Tailwind 组件对应关系时使用。",
+        "boundary": "不是新增统一基线；付费设计系统与开源代码范围分别确认。",
+        "reading_scope": "原 Figma 页无可读正文；已查官方文档搜索索引和官方 GitHub。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0756",
+        "source_url": "https://flowbite.com/figma",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "UI frameworks UI 框架",
+            "title": "flowbite.com",
+            "url": "https://flowbite.com/figma/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://flowbite.com/docs/getting-started/introduction/",
+          "https://github.com/themesberg/flowbite"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "组件结构、变体与行为"
+    },
+    {
+      "name": "Frigade Engage",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Frigade Engage",
+        "url": "https://engage-docs.frigade.com/overview",
+        "category": "UX／引导模式",
+        "role": "参考引导、清单与产品提示的组织方式。",
+        "boundary": "取所需的引导模式，不为每个页面强加导览或营销触达。",
+        "reading_scope": "已读官方主页及 Engage 文档概览。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0709",
+        "source_url": "https://frigade.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Product Onboarding and Tutorials 产品引导与教程",
+            "title": "Frigade – The future of product adoption",
+            "url": "https://frigade.com/",
+            "count": 1
+          },
+          {
+            "page": "Product Research and Development 产品研发",
+            "section": "Customer support tools 客户支持工具",
+            "title": "Frigade – The future of product adoption",
+            "url": "https://frigade.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://engage-docs.frigade.com/overview"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "任务流程与交互模式"
+    },
+    {
+      "name": "LottieFiles",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "LottieFiles",
+        "url": "https://lottiefiles.com/",
+        "category": "审美／动效素材",
+        "role": "用于明确有需求的加载、空状态、成功反馈或叙事动效。",
+        "boundary": "风格需筛选；不把卡通动效变成默认方案，检查性能和减少动态效果。",
+        "reading_scope": "已读官方素材库与工具范围，未逐动画测试。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0742",
+        "source_url": "https://lottiefiles.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "3D & Animation 3D 与动画",
+            "title": "LottieFilesLottieFiles: Download Free lightweight animations for websit…",
+            "url": "https://lottiefiles.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://lottiefiles.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "动效与3D"
+    },
+    {
+      "name": "Rive",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Rive",
+        "url": "https://rive.app/",
+        "category": "审美＋UX／交互动效",
+        "role": "参考状态驱动的交互图形与品牌关键时刻。",
+        "boundary": "案例参考与制作工具双角色分开；有产品价值才采用，不强制动画。",
+        "reading_scope": "已读官方用途、案例和运行时入口，未执行示例。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0317",
+        "source_url": "https://rive.app/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Graphics & Design 平面与设计",
+            "title": "Rive — a new way to design, build, and ship user interfaces",
+            "url": "https://rive.app/",
+            "count": 1
+          },
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Graphic design tools 平面设计工具",
+            "title": "Rive — a new way to design, build, and ship user interfaces",
+            "url": "https://rive.app/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://rive.app/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "动效与3D"
+    },
+    {
+      "name": "Spline",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Spline",
+        "url": "https://spline.design/",
+        "category": "审美／3D产品叙事",
+        "role": "适合有实体产品或空间叙事需求的首屏、产品展示。",
+        "boundary": "不推广到普通后台；3D 并不自动代表更高品质，需考虑加载、输入方式和降级。",
+        "reading_scope": "已读官方展示及编辑能力，未逐场景检查。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0318",
+        "source_url": "https://spline.design/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Graphics & Design 平面与设计",
+            "title": "Spline - 3D Design tool in the browser with real-time collab…",
+            "url": "https://spline.design/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://spline.design/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "动效与3D"
+    },
+    {
+      "name": "Lummi",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Lummi",
+        "url": "https://www.lummi.ai/",
+        "category": "审美／生成式图库",
+        "role": "缺少匹配的实拍素材时，按产品调性挑选图片、插画或3D素材。",
+        "boundary": "不是默认素材来源；逐张排除生成瑕疵、模板化与过度卡通表达。",
+        "reading_scope": "首页访问失败；仅核对官方文档与分类搜索索引，视觉品质待逐资产确认。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0774",
+        "source_url": "https://www.lummi.ai/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "AI Generative Media AI 生成图片 / 视频",
+            "title": "Lummi — Free AI Stock Images, Illustrations & 3D",
+            "url": "https://www.lummi.ai/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Stock photo sites 素材图片网站",
+            "title": "Lummi — Free AI Stock Images, Illustrations & 3D",
+            "url": "https://www.lummi.ai/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://docs.lummi.ai/about-lummi/welcome-to-lummi-ai/getting-started"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "摄影与人物素材"
+    },
+    {
+      "name": "Generated Photos",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Generated Photos",
+        "url": "https://generated.photos/",
+        "category": "审美／演示人物资产",
+        "role": "仅在演示数据需要人物头像或全身素材时按需使用。",
+        "boundary": "不能伪装成真实客户、用户或评价背书；另核具体许可。",
+        "reading_scope": "已读官方素材和使用场景概览，未下载素材。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0846",
+        "source_url": "https://generated.photos/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Stock photo sites 素材图片网站",
+            "title": "Generated Photos | Unique, worry-free model photos",
+            "url": "https://generated.photos/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://generated.photos/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "摄影与人物素材"
+    },
+    {
+      "name": "Subframe",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Subframe",
+        "url": "https://www.subframe.com/",
+        "category": "UI／设计与实现工具",
+        "role": "作为可视化 UI 设计与代码衔接工具候选，参考其公开演示中的页面组织。",
+        "boundary": "工具能力不等于设计标准，也不保证生成质量；先保留候选。",
+        "reading_scope": "已读官方首页公开演示；未登录编辑器或测试生成。",
+        "status": "按需候选：用户确认保留，不列入正式来源",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1637",
+        "source_url": "https://www.subframe.com/",
+        "source_occurrences": [
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Website builders 网站构建器",
+            "title": "Subframe – The best way to build UI, fast.",
+            "url": "https://www.subframe.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.subframe.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Blocks",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Blocks",
+        "url": "https://www.blocks.pm/",
+        "category": "低保真组件与线框",
+        "role": "用于先比较结构与信息优先级，避免过早绑死视觉风格；不把低保真块当成最终组件样式。",
+        "boundary": "用于结构比较与低保真表达；未核验Figma文件及全部变体，不直接用作最终视觉组件。",
+        "reading_scope": "已读官方低保真组件说明和案例入口；未打开Figma组件文件或核验全部变体。",
+        "status": "按需候选：用户确认保留",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0729",
+        "source_url": "https://www.blocks.pm/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Wireframing 线框设计",
+            "title": "Blocks : Your team’s wireframing tool, right in figma",
+            "url": "https://www.blocks.pm/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.blocks.pm/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "布局、层级与实现方法"
+    },
+    {
+      "name": "Three.js",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Three.js",
+        "url": "https://threejs.org/examples/",
+        "category": "网页3D效果与技术示例",
+        "role": "已有3D叙事需求时查官方examples与实现；目录可读但本次未实际运行具体效果。",
+        "boundary": "仅在确有3D叙事需求时选具体示例；未运行示例，需另查性能、响应式及产品适配。",
+        "reading_scope": "已读官网与examples入口；目录依赖脚本，未取得具体示例正文或运行效果，仅列按需候选。",
+        "status": "按需候选：用户确认保留",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0739",
+        "source_url": "https://threejs.org/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "3D & Animation 3D 与动画",
+            "title": "threejsThree.js – JavaScript 3D library",
+            "url": "https://threejs.org/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://threejs.org/examples/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "动效与3D"
+    },
+    {
+      "name": "Superside",
+      "tier": "按需候选",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/on-demand-candidates.json",
+      "resource": {
+        "name": "Superside",
+        "url": "https://www.superside.com/our-work",
+        "category": "品牌活动与创意案例",
+        "role": "Our Work可补品牌概念、动效和跨媒介表达；以具体案例为单位，不将服务商首页当作UI规范。",
+        "boundary": "仅作品牌概念、动效和跨媒介案例入口；未逐案例视觉审计，不作为UI审查规范。",
+        "reading_scope": "已读官方Our Work案例目录，未逐案例视觉审计；仅列创意参考候选。",
+        "status": "按需候选：用户确认保留",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0746",
+        "source_url": "https://www.superside.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "3D & Animation 3D 与动画",
+            "title": "SupersideSuperside: Your creative team’s creative team™",
+            "url": "https://www.superside.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.superside.com/our-work"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "整体风格、页面与品牌叙事"
+    },
+    {
+      "name": "Linear",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Linear",
+        "url": "https://linear.app/",
+        "category": "UI＋UX／高密度工作台",
+        "role": "优先查任务列表、状态、详情与局部操作的层级关系。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0905",
+        "source_url": "https://linear.app/",
+        "source_occurrences": [
+          {
+            "page": "Company Operations 公司经营",
+            "section": "Team collaboration software 团队协作软件",
+            "title": "linearLinear – Plan and build products",
+            "url": "https://linear.app/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "Project management software 项目管理软件",
+            "title": "linearLinear – Plan and build products",
+            "url": "https://linear.app/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Issue tracking software 问题追踪软件",
+            "title": "linearLinear – Plan and build products",
+            "url": "https://linear.app/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://linear.app/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Stripe",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Stripe",
+        "url": "https://stripe.com/",
+        "category": "审美＋产品／复杂产品表达",
+        "role": "优先查多产品叙事、信息分组、界面示意与行动入口。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1638",
+        "source_url": "https://stripe.com/",
+        "source_occurrences": [
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Website builders 网站构建器",
+            "title": "stripeStripe | Financial Infrastructure to Grow Your Revenue",
+            "url": "https://stripe.com/",
+            "count": 1
+          },
+          {
+            "page": "Finance 金融",
+            "section": "Payment 支付",
+            "title": "stripeStripe | Financial Infrastructure to Grow Your Revenue",
+            "url": "https://stripe.com/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://stripe.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Mercury",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Mercury",
+        "url": "https://mercury.com/",
+        "category": "UI／金融后台",
+        "role": "优先查账户概览、交易列表、指标与操作的组织；可继续查看官方 Demo。",
+        "boundary": "Demo 已定位，但本次文本工具未读取交互页面正文。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0246",
+        "source_url": "https://mercury.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Finance 金融",
+            "title": "MercuryOnline Business Banking For Startups & Small Businesses | Fi…",
+            "url": "https://mercury.com/",
+            "count": 1
+          },
+          {
+            "page": "Finance 金融",
+            "section": "Startup financial planning 初创财务规划",
+            "title": "MercuryOnline Business Banking For Startups & Small Businesses | Fi…",
+            "url": "https://mercury.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://mercury.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Wise",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Wise",
+        "url": "https://wise.com/",
+        "category": "UX＋产品／费用与金额表达",
+        "role": "优先查金额、币种、费用、预计结果与行动入口的关系。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0235",
+        "source_url": "https://wise.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Finance 金融",
+            "title": "WiseWise: The international account | Money without borders | Wi…",
+            "url": "https://wise.com/",
+            "count": 1
+          },
+          {
+            "page": "Finance 金融",
+            "section": "Neobanks 数字银行",
+            "title": "WiseWise: The international account | Money without borders | Wi…",
+            "url": "https://wise.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://wise.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Airbnb",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Airbnb",
+        "url": "https://www.airbnb.com/",
+        "category": "UI＋UX／搜索与预订",
+        "role": "优先查目的地、日期、人数以及结果卡片的组织。",
+        "boundary": "首页部分内容依赖 JavaScript；未走完整预订流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-1915",
+        "source_url": "https://www.airbnb.com/",
+        "source_occurrences": [
+          {
+            "page": "Consumer 消费者",
+            "section": "Transportation Services and Travel 交通服务旅游",
+            "title": "AirbnbAirbnb | Vacation rentals, cabins, beach houses, & more",
+            "url": "https://www.airbnb.com/",
+            "count": 1
+          },
+          {
+            "page": "Travel 旅行",
+            "section": "Short term rentals 短租",
+            "title": "AirbnbAirbnb | Vacation rentals, cabins, beach houses, & more",
+            "url": "https://www.airbnb.com/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.airbnb.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Craft",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Craft",
+        "url": "https://www.craft.do/",
+        "category": "审美＋UI／内容编辑",
+        "role": "优先查长内容、文档、任务和阅读层级的表现。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0053",
+        "source_url": "https://www.craft.do/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "AI",
+            "title": "Craft DocsCraft — Docs and Notes Editor",
+            "url": "https://www.craft.do/",
+            "count": 1
+          },
+          {
+            "page": "Mobbin App&Web",
+            "section": "Productivity 生产力",
+            "title": "Craft DocsCraft — Docs and Notes Editor",
+            "url": "https://www.craft.do/",
+            "count": 1
+          },
+          {
+            "page": "Company Operations 公司经营",
+            "section": "Team collaboration software 团队协作软件",
+            "title": "Craft DocsCraft — Docs and Notes Editor",
+            "url": "https://www.craft.do/?ref=producthunt",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "Note and writing apps 笔记与写作应用",
+            "title": "Craft DocsCraft — Docs and Notes Editor",
+            "url": "https://www.craft.do/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.craft.do/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Todoist",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Todoist",
+        "url": "https://www.todoist.com/",
+        "category": "UI＋UX／任务管理",
+        "role": "优先查任务、日期、优先级和列表操作的渐进呈现。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0093",
+        "source_url": "https://www.todoist.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Collaboration 协作",
+            "title": "Todoist | A To-Do List to Organize Your Work & Life",
+            "url": "https://www.todoist.com/",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "Time Management 时间管理",
+            "title": "Todoist | A To-Do List to Organize Your Work & Life",
+            "url": "https://www.todoist.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.todoist.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Raycast",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Raycast",
+        "url": "https://www.raycast.com/",
+        "category": "UI＋UX／命令与搜索",
+        "role": "优先查搜索结果、命令分组、动作提示和高效操作。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0534",
+        "source_url": "https://www.raycast.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Productivity 生产力",
+            "title": "raycastRaycast - Your shortcut to everything",
+            "url": "https://www.raycast.com/",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "App switcher 应用切换器",
+            "title": "raycastRaycast - Your shortcut to everything",
+            "url": "https://www.raycast.com/",
+            "count": 1
+          },
+          {
+            "page": "Engineering & Development 工程与开发",
+            "section": "Automation tools 自动化工具",
+            "title": "raycastRaycast - Your shortcut to everything",
+            "url": "https://www.raycast.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.raycast.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Headspace",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Headspace",
+        "url": "https://www.headspace.com/",
+        "category": "审美／内容与情绪表达",
+        "role": "仅在温和、陪伴型产品中参考内容分组与品牌语气，不通用化其插画或配色。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0342",
+        "source_url": "https://www.headspace.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Health & Fitness 健康与健身",
+            "title": "HeadspaceMental Health App for Meditation & Sleep - Headspace",
+            "url": "https://www.headspace.com/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.headspace.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Pitch",
+      "tier": "案例种子",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/product-case-seeds.json",
+      "resource": {
+        "name": "Pitch",
+        "url": "https://pitch.com/",
+        "category": "审美＋UI／创作产品",
+        "role": "优先查模板预览、内容展示和创作工具的品牌表达。",
+        "boundary": "仅建议按所列主题筛选具体案例；不能以品牌知名度证明全产品优秀，也不能把官网展示当成完整真实任务流程。",
+        "reading_scope": "已读当前官网公开首页说明与展示入口；未登录产品或逐页面、逐状态视觉审计。",
+        "status": "产品案例种子：用户确认收录，具体页面与状态待选",
+        "source_record": "analysis/2026-12-04-global-product-reference/shortlist.json",
+        "source_id": "GPR-0102",
+        "source_url": "https://pitch.com/",
+        "source_occurrences": [
+          {
+            "page": "Mobbin App&Web",
+            "section": "Collaboration 协作",
+            "title": "PitchPresentation software for fast-moving teams | Pitch",
+            "url": "https://pitch.com/",
+            "count": 1
+          },
+          {
+            "page": "Productivity 生产力",
+            "section": "AI Presentation Software AI 演示文稿软件",
+            "title": "PitchPresentation software for fast-moving teams | Pitch",
+            "url": "https://pitch.com/?ref=producthunt",
+            "count": 2
+          }
+        ],
+        "supplemental_sources": [
+          "https://pitch.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "产品案例种子"
+    },
+    {
+      "name": "Kittl",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Kittl",
+        "url": "https://www.kittl.com/",
+        "category": "制作与验证工具",
+        "role": "制作品牌图形、营销素材和相关视觉内容。",
+        "boundary": "用于执行素材制作，不是UI规范或效果依据；本轮不接入或使用生成工具。",
+        "reading_scope": "已读官方功能及应用场景。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          28
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Milanote",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Milanote",
+        "url": "https://milanote.com/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "组织情绪板、设计方向和参考证据。",
+        "boundary": "是组织资料的工具，不是被引用的设计知识来源；不新增强制审查步骤。",
+        "reading_scope": "已读官方创意项目与设计情绪板用途。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          31
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Arcade",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Arcade",
+        "url": "https://www.arcade.software/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "产品落地页需要展示真实使用过程时，制作交互演示与产品叙事。",
+        "boundary": "作为素材制作工具；演示不能代替真实功能或修复验证，不默认给每页添加演示。",
+        "reading_scope": "已读官网及Interactive Demo说明；未录制或发布。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          41
+        ],
+        "supplemental_sources": [
+          "https://www.arcade.software/product/interactive-demo"
+        ]
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Rotato",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Rotato",
+        "url": "https://rotato.app/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "把已有真实页面制作成设备样机图或产品展示动画。",
+        "boundary": "修饰呈现不等于修好了界面；审查与复核仍用原始页面画面。",
+        "reading_scope": "已读官方样机与动画功能介绍；未制作素材。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          42
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Artboard Studio",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Artboard Studio",
+        "url": "https://artboard.studio/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "制作设备、品牌与包装样机，辅助落地页资产表达。",
+        "boundary": "只作为表现制作工具，不能用展示图掩盖实际产品状态。",
+        "reading_scope": "已读官方样机类型及用途。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          44
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "EdrawMax",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "EdrawMax",
+        "url": "https://www.edrawmax.com/online/en/",
+        "category": "制作与验证工具",
+        "role": "需要解释结构或流程时绘制图示。",
+        "boundary": "制图能力不等于UX方法依据，暂不进入核心修复来源。",
+        "reading_scope": "原在线页仅返回运行提示；官网索引核对了流程图及图示工具定位。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          46
+        ],
+        "supplemental_sources": [
+          "https://www.edrawmax.com/"
+        ]
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Mockuuups Studio",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Mockuuups Studio",
+        "url": "https://mockuuups.studio/?ref=producthunt",
+        "category": "制作与验证工具",
+        "role": "需要实拍场景的设备展示时制作样机。",
+        "boundary": "与Rotato、Artboard Studio重叠，按素材形式选用，不把样机当验收证据。",
+        "reading_scope": "已读官方样机分类及制作说明。",
+        "status": "制作工具附件：用户确认单列，不列入核心修复依据",
+        "source_record": "analysis\\2026-12-04-notion-design-resources\\resource-review.json",
+        "source_occurrences": [
+          47
+        ],
+        "supplemental_sources": []
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Recraft",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Recraft",
+        "url": "https://www.recraft.ai/",
+        "category": "矢量与风格一致的素材制作",
+        "role": "可编辑矢量、自定义风格和成组资产有助于替换粗糙素材；需逐张审核，不能默认新增装饰。",
+        "boundary": "输出仍需逐资产检查与风格适配；不默认增加装饰，也不因可生成矢量就认定品质合格。",
+        "reading_scope": "已读官网公开定位或功能说明；未登录、运行工具或逐作品视觉审计。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0740",
+        "source_url": "https://www.recraft.ai/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "3D & Animation 3D 与动画",
+            "title": "AI Image Generator",
+            "url": "https://www.recraft.ai/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.recraft.ai/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Blender",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Blender",
+        "url": "https://www.blender.org/",
+        "category": "3D建模与渲染制作",
+        "role": "适合确需定制产品渲染或3D资产时使用；制作成本高，不是每个项目必用。",
+        "boundary": "有定制3D资产需求时使用；官网直接访问受限，仅以官方搜索摘要补定位，未实测。",
+        "reading_scope": "官网和手册直接读取失败；官方Features搜索摘要确认建模、动画及渲染定位。未实测。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0741",
+        "source_url": "https://www.blender.org/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "3D & Animation 3D 与动画",
+            "title": "Blender FoundationBlender - The Free and Open Source 3D Creation Software — bl…",
+            "url": "https://www.blender.org/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.blender.org/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Runway",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Runway",
+        "url": "https://runwayml.com/",
+        "category": "视频资产制作",
+        "role": "用于明确需要动态主视觉的项目，制作短片或素材变体；不把电影感自动等同于更好的UI。",
+        "boundary": "只在需要动态素材时使用；电影感不等于更好的UI，仍需复核内容与播放体验。",
+        "reading_scope": "已读官网公开定位或功能说明；未登录、运行工具或逐作品视觉审计。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0051",
+        "source_url": "https://runwayml.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "AI Generative Media AI 生成图片 / 视频",
+            "title": "Runway | Building AI to Simulate the World",
+            "url": "https://runwayml.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://runwayml.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Midjourney",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Midjourney",
+        "url": "https://www.midjourney.com/home",
+        "category": "视觉方向与图片生成",
+        "role": "探索主视觉、材质和摄影气质；输出是待审核素材，不能代替真实商品、品牌事实或可运行界面。",
+        "boundary": "输出是待审素材；不代替真实商品、品牌事实或可运行界面。",
+        "reading_scope": "已读官网公开定位或功能说明；未登录、运行工具或逐作品视觉审计。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0052",
+        "source_url": "https://www.midjourney.com/home",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "AI Generative Media AI 生成图片 / 视频",
+            "title": "www.midjourney.com",
+            "url": "https://www.midjourney.com/home",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.midjourney.com/home"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "FLORA",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "FLORA",
+        "url": "https://flora.ai/techniques",
+        "category": "品牌素材与创意工作流",
+        "role": "概念板、品牌方向和Technique Library可支持同一方向下的资产探索；不保证生成结果质量。",
+        "boundary": "只作为品牌素材与创意工作流工具；未运行工作流，不保证生成品质或跨素材一致性。",
+        "reading_scope": "已读官网及Technique Library品牌相关片段；未运行工作流或验证生成品质。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0769",
+        "source_url": "https://flora.ai/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "AI Generative Media AI 生成图片 / 视频",
+            "title": "FLORA — Your Creative Environment",
+            "url": "https://flora.ai/",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://flora.ai/techniques"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    },
+    {
+      "name": "Photoroom",
+      "tier": "工具附件",
+      "source_record": "resource-library/2026-12-04-confirmed-creative/production-tools.json",
+      "resource": {
+        "name": "Photoroom",
+        "url": "https://www.photoroom.com/",
+        "category": "产品图片编辑与场景制作",
+        "role": "可为商品图处理背景、裁切和系列一致性；修复应保持商品形态、标识与事实准确。",
+        "boundary": "编辑商品图片应保持形态、标识与事实准确；工具能力不能代替逐图复核。",
+        "reading_scope": "已读官网公开定位或功能说明；未登录、运行工具或逐作品视觉审计。",
+        "status": "工具附件：用户确认收录",
+        "source_record": "analysis/2026-12-04-notion-design-creative-expanded/shortlist.json",
+        "source_id": "GPR-0788",
+        "source_url": "https://www.photoroom.com/",
+        "source_occurrences": [
+          {
+            "page": "Design & Creative 设计与创意",
+            "section": "Background removal tools 背景移除",
+            "title": "PhotoroomRemove Background and Create Product Pictures | Photoroom",
+            "url": "https://www.photoroom.com/?ref=producthunt",
+            "count": 1
+          }
+        ],
+        "supplemental_sources": [
+          "https://www.photoroom.com/"
+        ],
+        "confirmed_on": "2026-12-04"
+      },
+      "purpose_group": "制作与验证工具"
+    }
+  ]
+}

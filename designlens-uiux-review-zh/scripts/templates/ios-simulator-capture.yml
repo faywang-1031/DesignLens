@@ -1,0 +1,65 @@
+# DesignLens: capture iOS simulator screenshots on a hosted Mac (GitHub Actions).
+#
+# Use when there is no Mac: route D in references/input-modes.md §1.3a.
+# 1. Generate the flows: python3 scripts/plan_to_maestro.py plan.json designlens-capture
+# 2. Copy this file to .github/workflows/designlens-capture.yml in the app's repository,
+#    and the designlens-capture folder to the repository root.
+# 3. Fill in the four values under "env" below.
+# 4. On GitHub: Actions → "DesignLens iOS capture" → Run workflow.
+#    Download the "designlens-screenshots" bundle when it finishes.
+#
+# This runs the app only in a simulator, with its demo data. It does not change app code.
+# The repository should be private. Only add this file with the owner's agreement.
+#
+# Expo / React Native projects: run `npx expo prebuild --platform ios` first (add it as a
+# step before "Build"), then point PROJECT at the generated ios/*.xcworkspace.
+
+name: DesignLens iOS capture
+on:
+  workflow_dispatch:
+
+env:
+  PROJECT: App.xcodeproj          # or ios/App.xcworkspace (then change -project to -workspace below)
+  SCHEME: App                     # the app's build scheme
+  APP_NAME: App                   # the .app bundle name produced by the build
+  DEVICE: iPhone 16               # a simulator available on the runner image
+
+jobs:
+  capture:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Maestro
+        run: |
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Boot simulator
+        run: |
+          xcrun simctl boot "$DEVICE" || true
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl status_bar booted override --time 9:41 --batteryState charged --batteryLevel 100
+
+      - name: Build
+        run: |
+          xcodebuild -project "$PROJECT" -scheme "$SCHEME" \
+            -sdk iphonesimulator -destination "platform=iOS Simulator,name=$DEVICE" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+
+      - name: Install app
+        run: xcrun simctl install booted "build/Build/Products/Debug-iphonesimulator/$APP_NAME.app"
+
+      - name: Capture every state
+        working-directory: designlens-capture
+        run: bash run.sh
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: designlens-screenshots
+          path: |
+            designlens-capture/*.png
+            designlens-capture/*.json
