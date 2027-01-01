@@ -1,51 +1,112 @@
 # DesignLens
 
-**UI/UX reviews for existing interfaces · 界面审查与视觉改版建议**
+**Find UI problems, see the evidence, and give your coding agent a repair plan.**
 
-[Download v0.9.56](https://github.com/faywang-1031/DesignLens/releases/tag/v0.9.56) · [中文使用说明](#中文使用说明) · [English guide](#english-guide)
+DesignLens is a UI/UX review skill for Codex and Claude Code. Start with a screenshot, recording, URL, or local project. Get annotated screens, specific fixes, and criteria for checking the result.
 
-DesignLens helps you see where users get stuck, what the interface actually renders, and what to change. It reviews screenshots, recordings, URLs, or local projects. It separates measured defects from design suggestions and flags anything that still needs verification.
+[Download v0.9.56](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-v0.9.56.zip) · [Quick start](#quick-start) · [Annotations](#visual-issue-annotations) · [Examples](#more-examples)
 
-| Language | Skill | Download |
-| --- | --- | --- |
-| 中文 | [designlens-uiux-review-zh](designlens-uiux-review-zh/SKILL.md) | [中文 ZIP](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-zh-v0.9.56.zip) |
-| English | [designlens-uiux-review](designlens-uiux-review/SKILL.md) | [English ZIP](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-v0.9.56.zip) |
+## Before & after
 
-## 中文使用说明
+![Driftwood desktop before and after. A scenic illustration and slogan give way to a clear trip offer, a coastal photo and a labeled booking form.](assets/showcase/hero-comparison.png)
 
-选择一种语言即可。下载对应的 ZIP，解压后把含 `SKILL.md`、`references/` 和 `scripts/` 的整个文件夹放到项目里。重新打开项目并开始新会话。
+**Driftwood · Campervan rentals** — How many people can sleep in a van? What does a night cost? The redesign answers both questions above the photo and puts the fleet comparison one click away.
 
-| 工具 | 中文版在项目中的位置 |
+DesignLens v0.9.56 produced the reviews and repair plans. A coding agent applied the approved changes to separate copies of the demo projects.
+
+## What DesignLens does
+
+| Review area | What the review helps you do |
 | --- | --- |
-| Codex | `.agents/skills/designlens-uiux-review-zh/SKILL.md` |
-| Claude Code | `.claude/skills/designlens-uiux-review-zh/SKILL.md` |
+| Layout and components | Compare spacing, alignment, icon placement, text contrast, and control states across screen sizes. |
+| User journeys | Follow a task from the first action through errors, recovery, and confirmation. |
+| Visual identity | Identify generic styling, distracting decoration, and gaps between the brand and its typography, color, imagery, or graphics. |
+| Evidence and priorities | Separate confirmed issues from design suggestions and flag anything that still needs a live check. |
 
-**第一次使用**　附上截图，或指向可以安全操作的本地项目。把下面的页面和任务换成自己的。
+## Visual issue annotations
 
-> 使用 designlens-uiux-review-zh 审查这个活动预约页面。用户需要找到合适的场次、完成预约并确认结果。请检查桌面和手机布局，区分已确认问题、待确认项和设计建议。输出审查报告、双语标注页、修复清单和整体改版的 DESIGN.md。保留原始文件。
+Open the HTML report and select a finding. The page highlights the affected elements and shows the reasoning and suggested fix alongside them. Switch between screens or replay the review in English or Chinese.
 
-v0.9.56 负责审查和建议。完成审查后，如需实际改版，请另行授权编码助手在副本上实施。
+![DesignLens highlights the three step markers and the connector on the Driftwood page. The selected finding appears in the side panel.](assets/showcase/annotation-overview.png)
 
-> 请阅读这次的 DESIGN.md、修复清单和配套参考，按 [实施说明](designlens-uiux-review-zh/references/repair-execution.md) 在项目副本中修改。保留真实内容、业务规则和主要操作。用相同视口和任务对照修改前后，交付可运行页面、对比图与未验证项。
+## From findings to fixes
 
-**运行条件**　截图适合观察可见问题。需要浏览器操作与几何测量时，请准备 Node.js、脚本可加载的 Playwright 和可用的 Chromium 浏览器。生成标注页需要 Python 3。Windows 原生弹层局部截图还需要 Pillow 和前台浏览器。使用脱敏数据，分享报告前检查截图和本地路径。
+On Driftwood, the dashed line ran **21.5 px below the centers** of the three step markers. Expand **More details** to see the evidence and the acceptance criteria.
 
-## English guide
+![The original connector grazes the bottom of the circles. The corrected connector runs through their centers. The evidence panel specifies a tolerance of one pixel.](assets/showcase/annotation-detail.png)
 
-Choose one language. Extract the ZIP and copy the entire skill folder, including `SKILL.md`, `references/`, and `scripts/`, into your project. Reopen the project and start a new session.
+The fix positions the line halfway down each marker. Check that the centers line up within **1 px** on desktop and that the line disappears when the steps stack on mobile.
 
-| Tool | English entry point in your project |
+## More examples
+
+### Bike fleet dashboard
+
+QingRide gives the district map more space and moves the selected district’s figures beside it. The operator can inspect a district without covering its neighbors.
+
+![QingRide before and after. A dark fleet dashboard with a floating map panel becomes a light workspace with a larger map and a separate district summary.](assets/showcase/dashboard-comparison.png)
+
+### Staff scheduling
+
+Shiftplan brings the staffing gap into the schedule header. The manager can see which day and shift need coverage without opening the reminder.
+
+![Shiftplan before and after. The redesigned weekly schedule puts an open Saturday shift above the team grid and shows shift times as bars.](assets/showcase/saas-comparison.png)
+
+### Coffee subscriptions
+
+Shanye Coffee replaces the mountain illustration with a close view of the bag and tasting card. The opening copy now includes the bag size and grind options.
+
+![Shanye Coffee before and after. The original landscape gives way to a bag of coffee, a tasting card and subscription details.](assets/showcase/ecommerce-comparison.png)
+
+<details>
+<summary><strong>See Driftwood on mobile at 390 px</strong></summary>
+
+The form trades a compact row of date fields for full-width controls. The new layout takes more scrolling, but each date now has more room.
+
+![Driftwood at 390 pixels before and after. The redesigned mobile screen shows pricing, a campervan photo and stacked booking fields.](assets/showcase/mobile-comparison.png)
+
+</details>
+
+*Screenshots come from demo projects. The dashboard, scheduling, and coffee examples were translated into English for display. The campervan image is AI-generated concept artwork.*
+
+## How it works
+
+1. **Set the task.** Describe who is using the interface and what they need to accomplish.
+2. **Review the evidence.** DesignLens inspects the screens, measures the live interface when available, and checks the task against relevant design principles.
+3. **Choose the scope.** Request focused repairs or a broader visual direction informed by design references.
+4. **Verify the result.** Authorize a coding agent to work on a copy, then repeat the same task at the same screen sizes.
+
+### What you get
+
+| Deliverable | How to use it |
 | --- | --- |
-| Codex | `.agents/skills/designlens-uiux-review/SKILL.md` |
-| Claude Code | `.claude/skills/designlens-uiux-review/SKILL.md` |
+| Review report | Prioritize confirmed issues, open questions, and suggestions. |
+| `designlens-redline.html` | Explore annotated screens and the evidence behind each finding. |
+| Repair list | Give the implementer specific changes and acceptance criteria. |
+| `DESIGN.md` | For a redesign, carry the chosen references, typography, colors, layout, and asset direction into implementation. |
 
-**Start a review** with a screenshot or a local project that is safe to operate. Replace the task below with the one your users need to complete.
+## Quick start
 
-> Use designlens-uiux-review to review this booking page. A visitor needs to find a session, reserve a spot and confirm the booking. Review desktop and mobile layouts. Separate confirmed issues, open questions and design suggestions. Deliver a report, a bilingual annotated page, a repair list and a DESIGN.md for a full visual redesign. Leave the original files unchanged.
+[Download the English skill](https://github.com/faywang-1031/DesignLens/releases/download/v0.9.56/designlens-uiux-review-v0.9.56.zip) and unzip it. Copy the entire `designlens-uiux-review` folder, including `SKILL.md`, `references/`, and `scripts/`, into your project.
 
-**Implement separately.** Version 0.9.56 reviews the interface and proposes fixes. When ready, authorize a coding assistant to implement the plan in a working copy.
+| Tool | Destination folder |
+| --- | --- |
+| Codex | `.agents/skills/designlens-uiux-review/` |
+| Claude Code | `.claude/skills/designlens-uiux-review/` |
 
-> Read DESIGN.md, the repair list and the cited references. Follow the [implementation guide](designlens-uiux-review/references/repair-execution.md) to update a copy of the project. Preserve real content, business rules and core actions. Repeat the same tasks at the same viewport sizes. Deliver the working copy, before-and-after screenshots and any remaining verification gaps.
+Reopen the project and start a new session. Attach a screenshot or point the agent to a local app. Replace the example task with your own.
 
-**Requirements.** Screenshots support visual review. Browser measurements require Node.js, Playwright resolvable from the scripts and a Chromium browser. The annotation builder uses Python 3. Native popup capture on Windows also needs Pillow and a foreground browser. Use sanitized test data and check screenshots and local paths before sharing reports.
+**1. Request a review**
 
+> Use designlens-uiux-review to review this rental site on desktop and mobile. A traveler needs to compare vans, select dates, and save a trip. Separate confirmed issues from suggestions and open questions. Deliver the report, annotated HTML, repair list, and a DESIGN.md for a redesign. Leave the source unchanged.
+
+**2. Implement the changes you approve**
+
+> Work on a copy of the project. Read DESIGN.md, the repair list, and the cited references. Follow the skill’s repair-execution.md guide and preserve the booking rules, prices, and core actions. Repeat the original task at the same viewport sizes. Show before-and-after screenshots and list anything you could not verify.
+
+[Implementation guide](designlens-uiux-review/references/repair-execution.md) · [English source](designlens-uiux-review/SKILL.md) · [Chinese source](designlens-uiux-review-zh/SKILL.md) · [All v0.9.56 downloads](https://github.com/faywang-1031/DesignLens/releases/tag/v0.9.56)
+
+## Requirements and limitations
+
+- **Screenshots and recordings** support review of visible states. Provide a runnable project or URL to check interactions and measure live elements.
+- **Browser checks** need Node.js, Playwright accessible to the scripts, and Chromium. Capturing native popups on Windows also requires Pillow and a foreground browser.
+- **Annotated HTML** requires Python 3. Use sample data and check screenshots and local paths before sharing reports.
